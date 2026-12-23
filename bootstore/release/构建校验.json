@@ -1,0 +1,29 @@
+{
+  "built_at": "2026-11-08T14:26:24",
+  "java": "OpenJDK 21.0.7",
+  "port": 22223,
+  "jar_sha256": "da791051f1444d0abfb94d580d660fcbfcd3a7f4cadc60e20fba267298c1f1fc",
+  "jar_bytes": 52624408,
+  "image_files": 106,
+  "tests": {
+    "total": 43,
+    "failures": 0,
+    "errors": 0
+  },
+  "checks": [
+    "packaged-configuration-points-to-java_2_12",
+    "106-images-bundled",
+    "90-image-addresses-verified-over-http-without-files-directory",
+    "admin-and-user-password-hashes-verified",
+    "remote-image-table-available",
+    "book-cover-banner-avatar-upload-save-and-readback-verified-with-rollback",
+    "packaged-frontend-matches-current-dist",
+    "22-user-identities-and-current-account-data-consolidated-in-user",
+    "orders-collections-comments-use-user-joins",
+    "user-login-and-image-workflows-verified-after-cutover"
+  ],
+  "launcher_updated_at": "2026-11-06T19:31:42",
+  "launcher_note": "Java 21 detection; rejects Java 17",
+  "latest_build": "Ordinary user data consolidated in java_2_12.user with existing IDs. Prior bookstore_user table retained as backup. All new application queries use user.",
+  "database": "java_2_12"
+}

@@ -1,0 +1,6 @@
+com\example\service\ImageStorageTest.class
+com\example\service\PasswordResetDemoTest.class
+com\example\service\SafetyTest.class
+com\example\service\CaptchaServiceTest.class
+com\example\service\OrdersPaginationTest.class
+com\example\service\DirectPurchaseTest.class
